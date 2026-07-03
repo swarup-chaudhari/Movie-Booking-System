@@ -1,0 +1,131 @@
+/* Page Background */
+
+.concerts-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b, #111827);
+  color: white;
+}
+
+/* Hero */
+
+.concert-hero {
+  text-align: center;
+  padding: 70px 20px;
+  background: linear-gradient(
+    135deg,
+    rgba(59, 130, 246, 0.2),
+    rgba(168, 85, 247, 0.2)
+  );
+  backdrop-filter: blur(10px);
+}
+
+.concert-hero h1 {
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.concert-hero p {
+  color: #d1d5db;
+  max-width: 700px;
+  margin: 15px auto;
+  font-size: 1.1rem;
+}
+
+/* Card */
+
+.concert-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.4s ease;
+  height: 100%;
+}
+
+.concert-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Poster */
+
+.poster-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.concert-poster {
+  height: 420px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.concert-card:hover .concert-poster {
+  transform: scale(1.08);
+}
+
+/* Price Badge */
+
+.price-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #ef4444;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 50px;
+  font-weight: bold;
+}
+
+/* Text */
+
+.concert-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: white;
+  min-height: 60px;
+}
+
+.concert-meta {
+  display: flex;
+  justify-content: space-between;
+  color: #cbd5e1;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.concert-language,
+.concert-location {
+  color: #d1d5db;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+/* Button */
+
+.book-btn {
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: 600;
+
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+
+  transition: 0.3s;
+}
+
+.book-btn:hover {
+  transform: scale(1.03);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .concert-hero h1 {
+    font-size: 2rem;
+  }
+
+  .concert-poster {
+    height: 350px;
+  }
+}

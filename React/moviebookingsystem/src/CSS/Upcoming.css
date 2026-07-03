@@ -1,0 +1,93 @@
+/* Page Heading */
+
+.upcoming-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #212529;
+}
+
+/* Card */
+
+.upcoming-movie-card {
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.35s ease;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  background: #fff;
+}
+
+.upcoming-movie-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Poster */
+
+.upcoming-movie-poster {
+  height: 500px;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Movie Name */
+
+.upcoming-movie-name {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #212529;
+}
+
+/* Badges */
+
+.upcoming-movie-info {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.upcoming-movie-info .badge {
+  font-size: 0.85rem;
+  padding: 8px 12px;
+  border-radius: 20px;
+}
+
+/* Genre */
+
+.upcoming-genre-text {
+  color: #6f42c1;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+/* Language */
+
+.upcoming-language-text {
+  color: #198754;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+/* Description */
+
+.upcoming-description {
+  color: #6c757d;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .upcoming-movie-poster {
+    height: 400px;
+  }
+
+  .upcoming-title {
+    font-size: 2rem;
+  }
+}

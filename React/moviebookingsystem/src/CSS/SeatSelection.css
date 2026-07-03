@@ -1,0 +1,12 @@
+.btn-outline-secondary:hover {
+  transform: scale(1.08);
+  transition: 0.2s ease;
+}
+
+.btn-success {
+  transform: scale(1.05);
+}
+
+.card {
+  transition: 0.3s ease;
+}
